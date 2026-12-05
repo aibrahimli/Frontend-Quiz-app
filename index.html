@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Frontend quiz app</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+ 
+  <body>
+  <div class="quiz-container">
+    <!-- 1. GİRİŞ MENYUSU (Start Menu) -->
+    <div id="start-screen" class="screen-row">
+      <div class="welcome-text">
+        <h1>Welcome to the <span>Frontend Quiz!</span></h1>
+        <p>Pick a subject to get started.</p>
+      </div>
+
+      <div class="subject-buttons">
+        <button class="subject-btn">
+          <div class="icon-box html-bg">
+            <img src="./assets/images/icon-html.svg" alt="HTML">
+          </div>
+          <span>HTML</span>
+        </button>
+
+        <button class="subject-btn">
+          <div class="icon-box css-bg">
+            <img src="./assets/images/icon-css.svg" alt="CSS">
+          </div>
+          <span>CSS</span>
+        </button>
+
+        <button class="subject-btn">
+          <div class="icon-box js-bg">
+            <img src="./assets/images/icon-js.svg" alt="JavaScript">
+          </div>
+          <span>Javascript</span>
+        </button>
+
+        <button class="subject-btn">
+          <div class="icon-box acc-bg">
+            <img src="./assets/images/icon-accessibility.svg" alt="Accessibility">
+          </div>
+          <span>Accessibility</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- 2. SUAL SƏHİFƏSİ (Question Screen) -->
+    <div id="question-screen" class="screen-row hidden">
+      <div class="question-section">
+        <div class="question-header">
+          <p class="question-number">Question 6 of 10</p>
+          <h2 class="question-text">Which of these color contrast ratios defines the minimum WCAG 2.1 Level AA requirement for normal text?</h2>
+        </div>
+
+        <div class="progress-bar">
+          <div class="progress-fill"></div>
+        </div>
+      </div>
+
+      <div class="options-section">
+        <button class="option-btn">
+          <span class="option-letter">A</span>
+          <span class="option-text">4.5 : 1</span>
+        </button>
+
+        <button class="option-btn">
+          <span class="option-letter">B</span>
+          <span class="option-text">3 : 1</span>
+        </button>
+
+        <button class="option-btn">
+          <span class="option-letter">C</span>
+          <span class="option-text">2.5 : 1</span>
+        </button>
+
+        <button class="option-btn">
+          <span class="option-letter">D</span>
+          <span class="option-text">5 : 1</span>
+        </button>
+
+        <button class="submit-btn">Submit answer</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>

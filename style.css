@@ -1,0 +1,206 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Rubik', sans-serif;
+}
+
+body {
+  background-color: #313E51;
+  color: #FFFFFF;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.quiz-container {
+  width: 100%;
+  max-width: 1160px;
+}
+
+.screen-row {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 64px;
+}
+
+.hidden {
+  display: none;
+}
+
+/* --- Giriş Menyusu --- */
+.welcome-text {
+  flex: 1;
+}
+
+.welcome-text h1 {
+  font-size: 64px;
+  font-weight: 300;
+  line-height: 1.1;
+  margin-bottom: 48px;
+}
+
+.welcome-text h1 span {
+  display: block;
+  font-weight: 500;
+}
+
+.welcome-text p {
+  font-size: 20px;
+  font-style: italic;
+  color: #ABC1E1;
+}
+
+.subject-buttons {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.subject-btn {
+  width: 100%;
+  background-color: #3B4D66;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 24px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  font-size: 28px;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 16px 40px rgba(49, 62, 81, 0.14);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.subject-btn:hover {
+  background-color: #465a75;
+  transform: translateY(-2px);
+}
+
+.icon-box {
+  width: 56px;
+  height: 56px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon-box img {
+  width: 40px;
+  height: 40px;
+}
+
+.html-bg { background-color: #FFF1E9; }
+.css-bg { background-color: #E0FDEF; }
+.js-bg { background-color: #EBF0FF; }
+.acc-bg { background-color: #F6E7FF; }
+
+/* --- Sual Səhifəsi --- */
+.question-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 450px;
+}
+
+.question-number {
+  font-size: 20px;
+  font-style: italic;
+  color: #ABC1E1;
+  margin-bottom: 24px;
+}
+
+.question-text {
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 16px;
+  background-color: #3B4D66;
+  border-radius: 999px;
+  padding: 4px;
+  margin-top: 40px;
+}
+
+.progress-fill {
+  width: 60%;
+  height: 100%;
+  background-color: #A729F5;
+  border-radius: 999px;
+}
+
+.options-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.option-btn {
+  width: 100%;
+  background-color: #3B4D66;
+  color: #FFFFFF;
+  border: 3px solid transparent;
+  border-radius: 24px;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  font-size: 28px;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 16px 40px rgba(49, 62, 81, 0.14);
+  transition: all 0.2s ease;
+}
+
+.option-btn:hover {
+  border-color: #A729F5;
+}
+
+.option-letter {
+  width: 56px;
+  height: 56px;
+  background-color: #F4F6FA;
+  color: #626C7F;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.option-btn:hover .option-letter {
+  background-color: #F6E7FF;
+  color: #A729F5;
+}
+
+.submit-btn {
+  width: 100%;
+  background-color: #A729F5;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 24px;
+  padding: 28px;
+  font-size: 28px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+  background-color: #b953f8;
+}
