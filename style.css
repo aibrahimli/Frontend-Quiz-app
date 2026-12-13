@@ -32,7 +32,7 @@ body {
   display: none;
 }
 
-/* --- Giriş --- */
+ 
 .welcome-text {
   flex: 1;
 }
@@ -103,7 +103,7 @@ body {
 .js-bg { background-color: #EBF0FF; }
 .acc-bg { background-color: #F6E7FF; }
 
-/* --- Sual --- */
+ 
 .question-section {
   flex: 1;
   display: flex;
