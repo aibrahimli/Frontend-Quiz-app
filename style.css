@@ -103,8 +103,7 @@ body {
 .js-bg { background-color: #EBF0FF; }
 .acc-bg { background-color: #F6E7FF; }
 
- 
-.question-section {
+ .question-section {
   flex: 1;
   display: flex;
   flex-direction: column;
